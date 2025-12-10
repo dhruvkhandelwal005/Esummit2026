@@ -1,0 +1,412 @@
+{
+  "coreTeam": {
+    "id": "core_team",
+    "chapter": "CHAPTER I",
+    "title": "The E-Cell Core Team",
+    "subtitle": "Leadership & Vision",
+    "texture": "/textures/ecell.jpg",
+    "members": [
+      {
+        "name": "Harshit Agarwal",
+        "role": "President",
+        "image": "/teams/ecell_core/president.jpg"
+      },
+      {
+        "name": "Hariom Mall",
+        "role": "Secretary",
+        "image": "/teams/ecell_core/secretary.jpg"
+      },
+      {
+        "name": "Kshitij Sharma",
+        "role": "Startup Head",
+        "image": "/teams/ecell_core/kshitij_sharma.jpg"
+      },
+      {
+        "name": "Satyam Kumar Rai",
+        "role": "E-cell Project Head",
+        "image": "/teams/ecell_core/satyam_kumar_rai.jpg"
+      },
+      {
+        "name": "Apoorva Mundada",
+        "role": "Lead",
+        "image": "/teams/ecell_core/apoorva_mundada.jpg"
+      },
+      {
+        "name": "Divyam Gupta",
+        "role": "Lead",
+        "image": "/teams/ecell_core/divyam_gupta.jpg"
+      },
+      {
+        "name": "Lissa Jain",
+        "role": "Lead",
+        "image": "/teams/ecell_core/lissa_jain.jpg"
+      },
+      {
+        "name": "Ness Dubey",
+        "role": "Lead",
+        "image": "/teams/ecell_core/ness_dubey.jpg"
+      },
+      {
+        "name": "Nakul Maheshwari",
+        "role": "Lead",
+        "image": "/teams/ecell_core/nakul_maheshwari.jpg"
+      }
+    ]
+  },
+  "techBackbone": {
+    "id": "web_app",
+    "chapter": "CHAPTER II",
+    "title": "The Tech Backbone",
+    "subtitle": "Web & App Development",
+    "texture": "/textures/web_app.jpg",
+    "members": [
+      {
+        "name": "Dhruv Khandelwal",
+        "role": "Lead",
+        "image": "/teams/web_app_lead.jpeg",
+        "github": "https://github.com/dhruvkhandelwal005",
+        "linkedin": "https://www.linkedin.com/in/dhruvkhandelwal005/"
+      },
+      {
+        "name": "S. Yashaswi Sai Govind",
+        "role": "Co-Lead",
+        "image": "/teams/web_app_colead.jpg",
+         "github": "https://github.com/Gov-10",
+        "linkedin": "https://www.linkedin.com/in/govind-sys-1061a2314/"
+      },
+      {
+        "name": "Bhavya Gautam",
+        "role": "Senior Member",
+        "image": "/teams/bhavya_gautam.jpg",
+         "github": "https://github.com/Bhavyagautam08",
+        "linkedin": "https://www.linkedin.com/in/bhavya-gautam-22a805333/"
+      },
+      {
+        "name": "Aryan Pande",
+        "role": "Senior Member",
+        "image": "/teams/aryan_pande.jpg",
+         "github": "https://github.com/AryanPande01",
+        "linkedin": "https://www.linkedin.com/in/aryan-pande-a19329341/"
+      },
+      {
+        "name": "Vedant Sahu",
+        "role": "Senior Member",
+        "image": "/teams/vedant_sahu.jpg",
+         "github": "https://github.com/vedantsahu06",
+        "linkedin": "https://www.linkedin.com/in/vedant-sahu-84409a327/"
+      },
+      {
+        "name": "Lakshit Verma",
+        "role": "Junior Member",
+        "image": "/teams/lakshit_verma.jpg",
+         "github": "https://github.com/yummyPancake2607",
+        "linkedin": "https://www.linkedin.com/in/lakshit-verma-933a56379/"
+      },
+      {
+        "name": "Satvik Rastogi",
+        "role": "Junior Member",
+        "image": "/teams/satvik_rastogi.jpg",
+         "github": "https://github.com/Satvik-art-creator",
+        "linkedin": "https://www.linkedin.com/in/satvikrastogi077/"
+      },
+      {
+        "name": "Harsh Jaiswal",
+        "role": "Junior Member",
+        "image": "/teams/harsh_jaiswal.jpg",
+         "github": "https://github.com/harsh-2107",
+        "linkedin": "https://www.linkedin.com/in/harsh-jaiswal-a67213369/"
+      }
+    ]
+  },
+  "eoc": {
+    "id": "eoc",
+    "chapter": "CHAPTER III",
+    "title": "The Strategic Frontline",
+    "subtitle": "Entrepreneurship Outreach Cell",
+    "texture": "/textures/eoc.jpg",
+    "members": [
+      {
+        "name": "Rushi Chandak",
+        "role": "Startup Street Lead",
+        "image": "/teams/eoc/rushi_chandak.jpg"
+      },
+      {
+        "name": "Raveena Basarimarad",
+        "role": "Pitchers Lead",
+        "image": "/teams/eoc/raveena_b.jpg"
+      },
+      {
+        "name": "Abhiram",
+        "role": "Maximize Lead",
+        "image": "/teams/eoc/abhiram.jpg"
+      },
+      {
+        "name": "Nikhil Makhija",
+        "role": "Finance Workshop Lead",
+        "image": "/teams/eoc/nikhil.jpeg"
+      },
+      {
+        "name": "Ayush Deore",
+        "role": "NVIDIA Workshop Lead",
+        "image": "/teams/eoc/ayush_deore.jpg"
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "multimedia",
+      "chapter": "CHAPTER IV",
+      "title": "Multimedia Domain",
+      "subtitle": "Visual Content",
+      "texture": "/textures/photography.jpg",
+      "members": [
+        {
+          "name": "Suraj Pratap Singh",
+          "role": "Lead",
+          "image": "/teams/multimedia_lead.jpg"
+        },
+        {
+          "name": "Dilkhush Choubey",
+          "role": "Co-Lead",
+          "image": "/teams/multimedia_colead.jpg"
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "chapter": "CHAPTER IV",
+      "title": "Marketing Domain",
+      "subtitle": "Outreach & Partnerships",
+      "texture": "/textures/marketing.jpg",
+      "members": [
+        {
+          "name": "Chakshu Shetty",
+          "role": "SRC",
+          "image": "/teams/marketing_src.webp"
+        },
+        {
+          "name": "Divyansh Khare",
+          "role": "SRC",
+          "image": "/teams/marketing_src_2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "content_anchoring",
+      "chapter": "CHAPTER IV",
+      "title": "Content & Anchoring",
+      "subtitle": "Creative Expression",
+      "texture": "/textures/content_anchoring.jpg",
+      "members": [
+        {
+          "name": "Tanaya Patne",
+          "role": "Lead",
+          "image": "/teams/content_&_anchoring_lead.jpg"
+        },
+        {
+          "name": "Shantanu Wankhede",
+          "role": "SRC",
+          "image": "/teams/content_&_anchoring_src_2.jpg"
+        },
+        {
+          "name": "Shashwat Mishra",
+          "role": "SRC",
+          "image": "/teams/content_&_anchoring_src.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hospitality",
+      "chapter": "CHAPTER IV",
+      "title": "Hospitality Domain",
+      "subtitle": "Guest Relations",
+      "texture": "/textures/hospitality.jpg",
+      "members": [
+        {
+          "name": "Priyanka Pawar",
+          "role": "Lead",
+          "image": "/teams/hospitality_lead.jpg"
+        }, 
+        {
+          "name": "Shruthi Rathod",
+          "role": "Co-Lead",
+          "image": "/teams/hospitality_colead.jpg"
+        }
+      ]
+    },
+    {
+      "id": "digital_outreach",
+      "chapter": "CHAPTER IV",
+      "title": "Digital Outreach",
+      "subtitle": "Online Presence",
+      "texture": "/textures/marketing.jpg",
+      "members": [
+        {
+          "name": "Shaurya Ingle",
+          "role": "Lead",
+          "image": "/teams/digital_outreach_lead.jpg"
+        }
+      ]
+    },
+    {
+      "id": "public_relations",
+      "chapter": "CHAPTER IV",
+      "title": "Public Relations",
+      "subtitle": "PR & Outreach",
+      "texture": "/textures/pr_outreach.jpg",
+      "members": [
+        {
+          "name": "Aditi Thakre",
+          "role": "Lead",
+          "image": "/teams/pr_outreach_lead.jpg"
+        },
+        {
+          "name": "Pranay Ukey",
+          "role": "Co-Lead",
+          "image": "/teams/pr_outreach_colead.jpg"
+        },
+        {
+          "name": "Aditya Pravin Bhalerao",
+          "role": "SRC",
+          "image": "/teams/pr_outreach_src.jpg"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "chapter": "CHAPTER IV",
+      "title": "Logistics",
+      "subtitle": "Operations & Planning",
+      "texture": "/textures/logistics.jpg",
+      "members": [
+        {
+          "name": "Shree Kulkarni",
+          "role": "Lead",
+          "image": "/teams/logistics_lead.jpg"
+        },
+        {
+          "name": "Harsh Aggarwal",
+          "role": "Co-Lead",
+          "image": "/teams/logistics_colead.jpg"
+        }
+      ]
+    },
+    {
+      "id": "stage_technical",
+      "chapter": "CHAPTER IV",
+      "title": "Stage & Technical",
+      "subtitle": "Technical Support",
+      "texture": "/textures/stage_technical.jpg",
+      "members": [
+        {
+          "name": "Prakarsh Praveen Jain",
+          "role": "Lead",
+          "image": "/teams/stage_lead.jpg"
+        },
+        {
+          "name": "Vedant Anjankar",
+          "role": "Co-Lead",
+          "image": "/teams/stage_colead.jpg"
+        },
+        {
+          "name": "Prathamesh Kale",
+          "role": "SRC",
+          "image": "/teams/stage_src.jpg"
+        }
+      ]
+    },
+    {
+      "id": "corporate",
+      "chapter": "CHAPTER IV",
+      "title": "Corporate",
+      "subtitle": "Corporate Relations",
+      "texture": "/textures/corporate.jpg",
+      "members": [
+        {
+          "name": "Gaurav Borikar",
+          "role": "Lead",
+          "image": "/teams/corporate_lead.jpg"
+        },
+        {
+          "name": "Lakshya Rajdev",
+          "role": "Lead",
+          "image": "/teams/corporate_lead_2.jpg"
+        },
+        {
+          "name": "Shreya Rai",
+          "role": "SRC",
+          "image": "/teams/corporate_src_2.jpg"
+        },
+        {
+          "name": "Manik Gautam",
+          "role": "SRC",
+          "image": "/teams/corporate_src_4.jpg"
+        },
+        {
+          "name": "Karuna Jagadale",
+          "role": "SRC",
+          "image": "/teams/corporate_src.jpg"
+        },
+        {
+          "name": "Amartya Jha",
+          "role": "SRC",
+          "image": "/teams/corporate_src_3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "chapter": "CHAPTER IV",
+      "title": "Design",
+      "subtitle": "Design & Branding",
+      "texture": "/textures/design.jpg",
+      "members": [
+        {
+          "name": "Shubh Gupta",
+          "role": "Co-Lead",
+          "image": "/teams/design_colead.jpg"
+        },
+        {
+          "name": "Ojas Wane",
+          "role": "SRC",
+          "image": "/teams/design_src_2.jpg"
+        },
+        {
+          "name": "Mohit Rathore",
+          "role": "SRC",
+          "image": "/teams/design_src.jpg"
+        }
+      ]
+    },
+    {
+      "id": "decor",
+      "chapter": "CHAPTER IV",
+      "title": "Decor",
+      "subtitle": "Decor & Setup",
+      "texture": "/textures/decor.jpg",
+      "members": [
+        {
+          "name": "Mouryagna Baindla",
+          "role": "Lead",
+          "image": "/teams/decor_lead.jpg"
+        },
+        {
+          "name": "Rhythem Gupta",
+          "role": "Co-Lead",
+          "image": "/teams/decor_colead.jpg"
+        },
+        {
+          "name": "Rishikesh Reddy",
+          "role": "SRC",
+          "image": "/teams/decor_src.jpg"
+        },
+        {
+          "name": "Diya Patel",
+          "role": "SRC",
+          "image": "/teams/decor_src_2.jpg"
+        }
+      ]
+    }
+  ]
+}
+
